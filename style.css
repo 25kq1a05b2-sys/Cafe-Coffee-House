@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8ef;
+    color: #333;
+}
+
+header {
+    background: #542d20;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+h2 {
+    color: #542d20;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.food-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.food-symbol {
+    font-size: 45px;
+}
+
+.food-card p {
+    color: #8b4513;
+    font-weight: bold;
+}
+
+.card {
+    background: white;
+    margin: 25px 0;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    padding: 12px;
+    margin: 10px 0 18px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+button {
+    background: #8b4513;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #542d20;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#payment {
+    text-align: center;
+}
+
+#qrImage {
+    display: block;
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    margin: 20px auto;
+    border: 2px solid #ddd;
+    padding: 5px;
+    background: white;
+}
+
+footer {
+    background: #542d20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #bill, #bill * {
+        visibility: visible;
+    }
+
+    #bill {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        box-shadow: none;
+    }
+
+    #bill button {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+}

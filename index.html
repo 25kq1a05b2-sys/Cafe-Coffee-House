@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Coffee House</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>☕ Cafe Coffee House</h1>
+    <p>Fresh Food | Fresh Coffee | Happy Moments</p>
+</header>
+
+<main>
+
+    <!-- Customer Details -->
+    <section class="card">
+        <h2>Customer Details</h2>
+
+        <label>Customer Name:</label>
+        <input type="text" id="customerName"
+               placeholder="Enter your name">
+
+        <label>Table Number:</label>
+        <select id="tableNumber">
+            <option value="1">Table 1</option>
+            <option value="2">Table 2</option>
+            <option value="3">Table 3</option>
+            <option value="4">Table 4</option>
+            <option value="5">Table 5</option>
+        </select>
+    </section>
+
+    <!-- Food Menu -->
+    <section>
+        <h2>🍽️ Our Food Menu</h2>
+        <div id="menu" class="menu-container"></div>
+    </section>
+
+    <!-- Shopping Cart -->
+    <section class="card">
+        <h2>🛒 Your Cart</h2>
+
+        <div id="cart"></div>
+
+        <h3>Total Amount: ₹<span id="total">0</span></h3>
+
+        <button onclick="checkout()">
+            💳 Checkout & Generate QR
+        </button>
+    </section>
+
+    <!-- QR Payment -->
+    <section id="payment" class="card hidden">
+
+        <h2>💳 QR Code Payment</h2>
+
+        <p>Scan QR Code using your UPI app</p>
+
+        <img id="qrImage"
+             alt="Payment QR Code"
+             width="250"
+             height="250">
+
+        <h3>Pay Amount: ₹<span id="payAmount">0</span></h3>
+
+        <button onclick="confirmDemoPayment()">
+            Confirm Demo Payment
+        </button>
+
+        <p id="paymentStatus"></p>
+
+    </section>
+
+    <!-- Final Bill -->
+    <section id="bill" class="card hidden">
+
+        <div id="billContent"></div>
+
+        <button onclick="window.print()">
+            🖨️ Print Bill
+        </button>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Thank You! Visit Again ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
